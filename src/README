@@ -1,0 +1,5 @@
+Compiling using the makefile
+make
+
+or manually:
+g++ main.cpp disease.cpp walker.cpp -o simulation

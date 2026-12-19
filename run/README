@@ -1,0 +1,8 @@
+Run (from the src folder, after compiling):
+./simulation
+This writes results.csv and simulation.xyz.
+
+Plot: python project_plot.py
+
+Files: input.dat = parameters used (hard-coded in main.cpp),
+output.dat = example results.csv (line 1: number of people, then time,sick,immune)

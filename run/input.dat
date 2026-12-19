@@ -1,0 +1,9 @@
+# Parameters used in the example run (set in main.cpp)
+people = 200
+grid_size = 50
+steps = 2000
+dt = 1
+p_c = 0.3
+p_h = 0.01
+sick_walkers = 5
+immune_walkers = 20
